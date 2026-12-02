@@ -1,3 +1,6 @@
+<img width="800" height="800" alt="git_gif" src="https://github.com/user-attachments/assets/095fdb4e-560e-48ff-b870-f77f0da9f3f9" />
+
+
 <h1 align="center">Hi 👋, I'm Yousuf</h1>
 <h3 align="center">A passionate Full Stack developer from Karachi, Pakistan.</h3>
 
